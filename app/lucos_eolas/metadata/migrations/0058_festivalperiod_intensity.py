@@ -15,6 +15,6 @@ class Migration(migrations.Migration):
         migrations.AddField(
             model_name='festivalperiod',
             name='intensity',
-            field=lucos_eolas.metadata.fields.RDFFloatField(db_comment='How strongly this period boosts related music, from 0 (none) to 1 (full boost).', default=1.0, help_text='How strongly this period boosts related music. 1 is the full boost, 0 is none. Values in between are not proportional: 0.5 is much weaker than half of the full boost. Only applies while the period is current.', validators=[django.core.validators.MinValueValidator(0.0), django.core.validators.MaxValueValidator(1.0)], verbose_name='intensity'),
+            field=lucos_eolas.metadata.fields.RDFFloatField(db_comment='How strongly this period boosts related music, from 0 (none) to 1 (full boost).', default=1.0, help_text='How strongly this period boosts related music. The boost applied is the full boost raised to the power of this value: 1 gives the full boost, 0 gives no boost, and 0.5 gives the square root of the full boost. Only applies while the period is current.', validators=[django.core.validators.MinValueValidator(0.0), django.core.validators.MaxValueValidator(1.0)], verbose_name='intensity'),
         ),
     ]

@@ -337,14 +337,16 @@ msgstr "déine"
 
 #: lucos_eolas/metadata/models.py:561
 msgid ""
-"How strongly this period boosts related music. 1 is the full boost, 0 is "
-"none. Values in between are not proportional: 0.5 is much weaker than half "
-"of the full boost. Only applies while the period is current."
+"How strongly this period boosts related music. The boost applied is the full "
+"boost raised to the power of this value: 1 gives the full boost, 0 gives no "
+"boost, and 0.5 gives the square root of the full boost. Only applies while "
+"the period is current."
 msgstr ""
-"Cé chomh láidir is a threisíonn an tréimhse seo ceol gaolmhar. Is é 1 an "
-"treisiú iomlán, agus is é 0 gan aon treisiú. Níl na luachanna idir eatarthu "
-"comhréireach: tá 0.5 i bhfad níos laige ná leath den treisiú iomlán. Ní "
-"bhaineann sé ach nuair atá an tréimhse reatha."
+"Cé chomh láidir is a threisíonn an tréimhse seo ceol gaolmhar. Is é an "
+"treisiú a chuirtear i bhfeidhm ná an treisiú iomlán arna ardú go dtí "
+"cumhacht an luacha seo: tugann 1 an treisiú iomlán, tugann 0 gan aon "
+"treisiú, agus tugann 0.5 fréamh chearnach an treisithe iomláin. Ní bhaineann "
+"sé ach nuair atá an tréimhse reatha."
 
 #: lucos_eolas/metadata/models.py:570
 msgid "Festival Period"

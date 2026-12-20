@@ -558,8 +558,9 @@ class FestivalPeriod(EolasModel):
 		validators=[MinValueValidator(0.0), MaxValueValidator(1.0)],
 		verbose_name=_('intensity'),
 		help_text=_(
-			'How strongly this period boosts related music. 1 is the full boost, 0 is none. '
-			'Values in between are not proportional: 0.5 is much weaker than half of the full boost. '
+			'How strongly this period boosts related music. '
+			'The boost applied is the full boost raised to the power of this value: '
+			'1 gives the full boost, 0 gives no boost, and 0.5 gives the square root of the full boost. '
 			'Only applies while the period is current.'
 		),
 		rdf_predicate=EOLAS_NS.periodIntensity,
