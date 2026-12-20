@@ -1727,3 +1727,53 @@ class EurovisionFestivalMigrationTest(TestCase):
 		from django.apps import apps
 		migration.populate_eurovision(apps, None)
 		self.assertEqual(Festival.objects.filter(name='Eurovision Song Contest').count(), 1)
+
+
+class FestivalPeriodIntensityTest(TestCase):
+	"""FestivalPeriod.intensity: 0-1 validated, default 1.0, exposed in the list JSON, Christmas build-up set to 0.5."""
+
+	AUTH = {'HTTP_AUTHORIZATION': 'key key'}
+
+	@classmethod
+	def setUpTestData(cls):
+		cls.calendar = Calendar.objects.create(name='Gregorian')
+		cls.month = Month.objects.create(name='December', calendar=cls.calendar, order_in_calendar=12)
+		cls.festival = Festival.objects.create(name='Christmas', day_of_month=25, month=cls.month)
+
+	def _period(self, name='Christmas build-up', **kwargs):
+		return FestivalPeriod.objects.create(
+			name=name, festival=self.festival, start_day=1, start_month=self.month, duration_days=15, **kwargs
+		)
+
+	def test_defaults_to_one(self):
+		self.assertEqual(self._period().intensity, 1.0)
+
+	def test_valid_values_accepted(self):
+		for value in (0, 0.5, 1):
+			period = FestivalPeriod(name='p', festival=self.festival, start_day=1, start_month=self.month, duration_days=3, intensity=value)
+			period.full_clean()
+
+	def test_out_of_range_rejected(self):
+		for value in (-0.1, 1.1):
+			period = FestivalPeriod(name='p', festival=self.festival, start_day=1, start_month=self.month, duration_days=3, intensity=value)
+			with self.assertRaises(ValidationError) as ctx:
+				period.full_clean()
+			self.assertIn('intensity', ctx.exception.message_dict)
+
+	def test_intensity_in_list_json_as_number(self):
+		self._period(intensity=0.5)
+		response = self.client.get('/metadata/festivalperiod/list/', **self.AUTH)
+		self.assertEqual(response.status_code, 200)
+		self.assertEqual(response.json()[0]['intensity'], 0.5)
+
+	def test_data_migration_sets_only_christmas_build_up(self):
+		import importlib
+		from django.apps import apps
+		migration = importlib.import_module('lucos_eolas.metadata.migrations.0059_christmas_build_up_intensity')
+		build_up = self._period()
+		full = self._period(name='Full Christmas')
+		migration.set_build_up_intensity(apps, None)
+		build_up.refresh_from_db()
+		full.refresh_from_db()
+		self.assertEqual(build_up.intensity, 0.5)
+		self.assertEqual(full.intensity, 1.0)
