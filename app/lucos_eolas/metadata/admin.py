@@ -1,6 +1,8 @@
 import logging
 
+from django import forms
 from django.contrib import admin
+from django.db import models
 from .models import *
 from .signals import metadata_post_delete
 from .utils_case import smart_lower, smart_title
@@ -442,7 +444,10 @@ eolasadmin.register(Person, PersonAdmin)
 class FestivalPeriodInline(admin.TabularInline):
 	model = FestivalPeriod
 	extra = 1
-	fields = ['name', 'start_day', 'start_month', 'duration_days']
+	fields = ['name', 'start_day', 'start_month', 'duration_days', 'intensity']
+	formfield_overrides = {
+		models.FloatField: {'widget': forms.NumberInput(attrs={'min': 0, 'max': 1, 'step': 0.1})},
+	}
 
 class FestivalAdmin(EolasModelAdmin):
 	inlines = [FestivalPeriodInline]

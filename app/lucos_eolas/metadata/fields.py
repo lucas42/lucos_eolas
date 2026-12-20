@@ -119,6 +119,25 @@ class RDFDecimalField(models.DecimalField):
 			))
 		return g
 
+class RDFFloatField(models.FloatField):
+	rdf_type = rdflib.OWL.DatatypeProperty
+	rdf_range = rdflib.XSD.double
+	def __init__(self, *args, rdf_predicate=None, rdf_label=None, **kwargs):
+		super().__init__(*args, **kwargs)
+		self.rdf_predicate = rdf_predicate
+		self.rdf_label = rdf_label
+	def get_rdf(self, obj):
+		g = rdflib.Graph()
+		value = getattr(obj, self.name)
+		# 0 is meaningful (no boost), so test for None rather than falsiness
+		if value is not None and self.rdf_predicate:
+			g.add((
+				rdflib.URIRef(obj.get_absolute_url()),
+				self.rdf_predicate,
+				rdflib.Literal(value, datatype=self.rdf_range),
+			))
+		return g
+
 class RDFIntegerField(models.IntegerField):
 	rdf_type = rdflib.OWL.DatatypeProperty
 	rdf_range = rdflib.XSD.short

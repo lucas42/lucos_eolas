@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-12 00:04+0000\n"
+"POT-Creation-Date: 2026-12-20 15:59+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -14,37 +14,37 @@ msgstr ""
 "Plural-Forms: nplurals=5; plural=(n==1 ? 0 : n==2 ? 1 : n<7 ? 2 : n<11 ? 3 : "
 "4);\n"
 
-#: lucos_eolas/metadata/admin.py:29
+#: lucos_eolas/metadata/admin.py:102
 msgid "Select at least 2 entities to merge."
 msgstr ""
 
-#: lucos_eolas/metadata/admin.py:36
+#: lucos_eolas/metadata/admin.py:109
 msgid "Please select a valid merge target."
 msgstr ""
 
-#: lucos_eolas/metadata/admin.py:61
+#: lucos_eolas/metadata/admin.py:134
 msgid "entity"
 msgstr ""
 
-#: lucos_eolas/metadata/admin.py:66 lucos_eolas/metadata/admin.py:122
+#: lucos_eolas/metadata/admin.py:139 lucos_eolas/metadata/admin.py:195
 msgid "Select merge target"
 msgstr ""
 
-#: lucos_eolas/metadata/admin.py:72
+#: lucos_eolas/metadata/admin.py:145
 msgid "Merge selected entities"
 msgstr ""
 
-#: lucos_eolas/metadata/admin.py:140
+#: lucos_eolas/metadata/admin.py:213
 #: lucos_eolas/metadata/templates/admin/metadata/merge_with.html:10
 #: lucos_eolas/templates/admin/change_form_object_tools.html:8
 msgid "Merge with…"
 msgstr "Cumaisc le…"
 
-#: lucos_eolas/metadata/admin.py:223
+#: lucos_eolas/metadata/admin.py:296
 msgid "Duplicate name found"
 msgstr ""
 
-#: lucos_eolas/metadata/admin.py:306
+#: lucos_eolas/metadata/admin.py:379
 msgid "contains"
 msgstr "comhdhéanta"
 
@@ -56,11 +56,11 @@ msgstr "Meiteashonraí"
 msgid "name"
 msgstr "ainm"
 
-#: lucos_eolas/metadata/fields.py:162
+#: lucos_eolas/metadata/fields.py:181
 msgid "Wikipedia URL Slug"
 msgstr "Sluga URL Vicipéid"
 
-#: lucos_eolas/metadata/fields.py:163
+#: lucos_eolas/metadata/fields.py:182
 msgid ""
 "The URL Slug used by the primary page regarding this item on the English "
 "Language instance of Wikipedia"
@@ -68,243 +68,243 @@ msgstr ""
 "An sluga URL a úsáideann an príomhleathanach maidir leis an mír seo ar an "
 "Vicipéid Béarla"
 
-#: lucos_eolas/metadata/models.py:53
+#: lucos_eolas/metadata/models.py:54
 msgid "also known as"
 msgstr "nó mar is fearr aithne"
 
-#: lucos_eolas/metadata/models.py:54
+#: lucos_eolas/metadata/models.py:55
 msgid "Enter alternate names separated by commas."
 msgstr "Cuir isteach ainmneacha eile scartha le camóga."
 
-#: lucos_eolas/metadata/models.py:140 lucos_eolas/metadata/models.py:917
+#: lucos_eolas/metadata/models.py:141 lucos_eolas/metadata/models.py:931
 msgid "People"
 msgstr "Daoine"
 
-#: lucos_eolas/metadata/models.py:141
+#: lucos_eolas/metadata/models.py:142
 msgid "Anthropological"
 msgstr "Antraipeolaíoch"
 
-#: lucos_eolas/metadata/models.py:142
+#: lucos_eolas/metadata/models.py:143
 msgid "Advisory"
 msgstr "Rabhadh"
 
-#: lucos_eolas/metadata/models.py:143
+#: lucos_eolas/metadata/models.py:144
 msgid "Anthropogeographical"
 msgstr "Antrapaigeografach"
 
-#: lucos_eolas/metadata/models.py:144
+#: lucos_eolas/metadata/models.py:145
 msgid "Musical"
 msgstr "Ceolmhar"
 
-#: lucos_eolas/metadata/models.py:145
+#: lucos_eolas/metadata/models.py:146
 msgid "Aquatic"
 msgstr "Uisceach"
 
-#: lucos_eolas/metadata/models.py:146
+#: lucos_eolas/metadata/models.py:147
 msgid "Terrestrial"
 msgstr "Domhanda"
 
-#: lucos_eolas/metadata/models.py:147
+#: lucos_eolas/metadata/models.py:148
 msgid "Cosmic"
 msgstr "Cosmach"
 
-#: lucos_eolas/metadata/models.py:148
+#: lucos_eolas/metadata/models.py:149
 msgid "Supernatural"
 msgstr "Osnádúrtha"
 
-#: lucos_eolas/metadata/models.py:149
+#: lucos_eolas/metadata/models.py:150
 msgid "Historical"
 msgstr "Stairiúil"
 
-#: lucos_eolas/metadata/models.py:150
+#: lucos_eolas/metadata/models.py:151
 msgid "Temporal"
 msgstr "Teamparálta"
 
-#: lucos_eolas/metadata/models.py:151
+#: lucos_eolas/metadata/models.py:152
 msgid "Mathematical"
 msgstr "Matamaiticiúil"
 
-#: lucos_eolas/metadata/models.py:152
+#: lucos_eolas/metadata/models.py:153
 msgid "Technological"
 msgstr "Teicneolaíochta"
 
-#: lucos_eolas/metadata/models.py:153
+#: lucos_eolas/metadata/models.py:154
 msgid "Meteorological"
 msgstr "Meitéareolaíochta"
 
-#: lucos_eolas/metadata/models.py:154
+#: lucos_eolas/metadata/models.py:155
 msgid "Meta"
 msgstr "Meit"
 
-#: lucos_eolas/metadata/models.py:155
+#: lucos_eolas/metadata/models.py:156
 msgid "Dramaturgical"
 msgstr "Drámaturgach"
 
-#: lucos_eolas/metadata/models.py:156
+#: lucos_eolas/metadata/models.py:157
 msgid "Literary"
 msgstr "Litríocht"
 
-#: lucos_eolas/metadata/models.py:162 lucos_eolas/metadata/models.py:630
-#: lucos_eolas/metadata/models.py:860
+#: lucos_eolas/metadata/models.py:163 lucos_eolas/metadata/models.py:644
+#: lucos_eolas/metadata/models.py:874
 msgid "plural"
 msgstr "iolra"
 
-#: lucos_eolas/metadata/models.py:169 lucos_eolas/metadata/models.py:867
+#: lucos_eolas/metadata/models.py:170 lucos_eolas/metadata/models.py:881
 msgid "category"
 msgstr "Catagóir"
 
-#: lucos_eolas/metadata/models.py:174
+#: lucos_eolas/metadata/models.py:175
 msgid "Place Type"
 msgstr "Cineál Áite"
 
-#: lucos_eolas/metadata/models.py:175
+#: lucos_eolas/metadata/models.py:176
 msgid "Place Types"
 msgstr "Cineálacha Áiteanna"
 
-#: lucos_eolas/metadata/models.py:190 lucos_eolas/metadata/models.py:259
+#: lucos_eolas/metadata/models.py:191 lucos_eolas/metadata/models.py:260
 msgid "Place"
 msgstr "Áit"
 
-#: lucos_eolas/metadata/models.py:204 lucos_eolas/metadata/models.py:674
-#: lucos_eolas/metadata/models.py:911
+#: lucos_eolas/metadata/models.py:205 lucos_eolas/metadata/models.py:688
+#: lucos_eolas/metadata/models.py:925
 msgid "fictional"
 msgstr "ficseanúil"
 
-#: lucos_eolas/metadata/models.py:213
+#: lucos_eolas/metadata/models.py:214
 #, fuzzy
 #| msgid "contains"
 msgid "contained in"
 msgstr "comhdhéanta"
 
-#: lucos_eolas/metadata/models.py:224
+#: lucos_eolas/metadata/models.py:225
 msgid "partially contained in"
 msgstr ""
 
-#: lucos_eolas/metadata/models.py:235
+#: lucos_eolas/metadata/models.py:236
 msgid "territory of"
 msgstr ""
 
-#: lucos_eolas/metadata/models.py:246
+#: lucos_eolas/metadata/models.py:247
 msgid "bounds"
 msgstr ""
 
-#: lucos_eolas/metadata/models.py:254
+#: lucos_eolas/metadata/models.py:255
 msgid "metonym"
 msgstr "meatonaim"
 
-#: lucos_eolas/metadata/models.py:256
+#: lucos_eolas/metadata/models.py:257
 msgid "Something this place is often used as a substitue for"
 msgstr "Rud a úsáidtear an áit seo go minic mar ionadach dó"
 
-#: lucos_eolas/metadata/models.py:260
+#: lucos_eolas/metadata/models.py:261
 msgid "Places"
 msgstr "Áiteanna"
 
-#: lucos_eolas/metadata/models.py:296
+#: lucos_eolas/metadata/models.py:297
 msgid "order"
 msgstr "ord"
 
-#: lucos_eolas/metadata/models.py:304
+#: lucos_eolas/metadata/models.py:305
 msgid "Day of the Week"
 msgstr "Lá na Seachtaine"
 
-#: lucos_eolas/metadata/models.py:305
+#: lucos_eolas/metadata/models.py:306
 msgid "Days of the Week"
 msgstr "Laethanta na Seachtaine"
 
-#: lucos_eolas/metadata/models.py:315
+#: lucos_eolas/metadata/models.py:316
 msgid "Temporal calendar ID"
 msgstr ""
 
-#: lucos_eolas/metadata/models.py:316
+#: lucos_eolas/metadata/models.py:317
 msgid ""
 "The calendar identifier used by the TC39 Temporal API (e.g. \"gregory\", "
 "\"hebrew\", \"islamic\", \"chinese\", \"indian\")."
 msgstr ""
 
-#: lucos_eolas/metadata/models.py:320
+#: lucos_eolas/metadata/models.py:321
 msgid "Calendar"
 msgstr "Féilire"
 
-#: lucos_eolas/metadata/models.py:321
+#: lucos_eolas/metadata/models.py:322
 msgid "Calendars"
 msgstr "Féilirí"
 
-#: lucos_eolas/metadata/models.py:340
+#: lucos_eolas/metadata/models.py:341
 msgid "order in calendar"
 msgstr "ordú sa fhéilire"
 
-#: lucos_eolas/metadata/models.py:350
+#: lucos_eolas/metadata/models.py:351
 msgid "Temporal month code"
 msgstr ""
 
-#: lucos_eolas/metadata/models.py:351
+#: lucos_eolas/metadata/models.py:352
 msgid ""
 "The stable month code used by the TC39 Temporal API (e.g. \"M01\", \"M07\", "
 "\"M06L\" for Adar II). Stable across leap/non-leap years."
 msgstr ""
 
-#: lucos_eolas/metadata/models.py:355
+#: lucos_eolas/metadata/models.py:356
 msgid "Month"
 msgstr "Mí"
 
-#: lucos_eolas/metadata/models.py:356
+#: lucos_eolas/metadata/models.py:357
 msgid "Months"
 msgstr "Míonna"
 
-#: lucos_eolas/metadata/models.py:379
+#: lucos_eolas/metadata/models.py:380
 msgid "start year"
 msgstr "bliain tosaigh"
 
-#: lucos_eolas/metadata/models.py:382
+#: lucos_eolas/metadata/models.py:383
 msgid "Approximate year the event started, in the Gregorian Calendar"
 msgstr "Garbh-bhliain a thosaigh an imeacht, sa fhéilire Ghréagóra"
 
-#: lucos_eolas/metadata/models.py:388
+#: lucos_eolas/metadata/models.py:389
 msgid "end year"
 msgstr "bliain dheireanach"
 
-#: lucos_eolas/metadata/models.py:391
+#: lucos_eolas/metadata/models.py:392
 msgid "Approximate year the event ended, in the Gregorian Calendar"
 msgstr "Garbh-bhliain a chríochnaigh an imeacht, sa fhéilire Ghréagóra"
 
-#: lucos_eolas/metadata/models.py:397
+#: lucos_eolas/metadata/models.py:398
 msgid "Historical Event"
 msgstr "Imeacht Stairiúil"
 
-#: lucos_eolas/metadata/models.py:398
+#: lucos_eolas/metadata/models.py:399
 msgid "Historical Events"
 msgstr "Imeachtaí Stairiúla"
 
-#: lucos_eolas/metadata/models.py:429
+#: lucos_eolas/metadata/models.py:430
 msgid "day of month"
 msgstr "lá den mhí"
 
-#: lucos_eolas/metadata/models.py:432
+#: lucos_eolas/metadata/models.py:433
 msgid "The day of the month on which the festival's defining day falls."
 msgstr "An lá den mhí a dtiteann lá sainithe na féile air."
 
-#: lucos_eolas/metadata/models.py:440
+#: lucos_eolas/metadata/models.py:441
 msgid "month"
 msgstr "mí"
 
-#: lucos_eolas/metadata/models.py:441
+#: lucos_eolas/metadata/models.py:442
 msgid "The month in which the festival's defining day falls."
 msgstr "An mhí a dtiteann lá sainithe na féile inti."
 
-#: lucos_eolas/metadata/models.py:456
+#: lucos_eolas/metadata/models.py:457
 msgid "Festival"
 msgstr "Féile"
 
-#: lucos_eolas/metadata/models.py:457
+#: lucos_eolas/metadata/models.py:458
 msgid "Festivals"
 msgstr "Féilte"
 
-#: lucos_eolas/metadata/models.py:528
+#: lucos_eolas/metadata/models.py:529
 msgid "start day"
 msgstr "lá tosaigh"
 
-#: lucos_eolas/metadata/models.py:529
+#: lucos_eolas/metadata/models.py:530
 msgid ""
 "Day of the month on which this period begins. Leave blank for a whole-month "
 "period."
@@ -312,34 +312,49 @@ msgstr ""
 "An lá den mhí a dtosaíonn an tréimhse seo. Fág bán le haghaidh tréimhse "
 "mhíosa iomláin."
 
-#: lucos_eolas/metadata/models.py:540
+#: lucos_eolas/metadata/models.py:541
 msgid "start month"
 msgstr "mí tosaigh"
 
-#: lucos_eolas/metadata/models.py:541
+#: lucos_eolas/metadata/models.py:542
 msgid "The month in which this period begins."
 msgstr "An mhí a dtosaíonn an tréimhse seo inti."
 
-#: lucos_eolas/metadata/models.py:549
+#: lucos_eolas/metadata/models.py:550
 msgid "duration (days)"
 msgstr "fad (laethanta)"
 
-#: lucos_eolas/metadata/models.py:550
+#: lucos_eolas/metadata/models.py:551
 msgid ""
 "Length of this period in days. Leave blank for a single day or a whole month."
 msgstr ""
 "Fad na tréimhse seo i laethanta. Fág bán le haghaidh aon lá amháin nó míosa "
 "iomláine."
 
-#: lucos_eolas/metadata/models.py:556
+#: lucos_eolas/metadata/models.py:559
+msgid "intensity"
+msgstr "déine"
+
+#: lucos_eolas/metadata/models.py:561
+msgid ""
+"How strongly this period boosts related music. 1 is the full boost, 0 is "
+"none. Values in between are not proportional: 0.5 is much weaker than half "
+"of the full boost. Only applies while the period is current."
+msgstr ""
+"Cé chomh láidir is a threisíonn an tréimhse seo ceol gaolmhar. Is é 1 an "
+"treisiú iomlán, agus is é 0 gan aon treisiú. Níl na luachanna idir eatarthu "
+"comhréireach: tá 0.5 i bhfad níos laige ná leath den treisiú iomlán. Ní "
+"bhaineann sé ach nuair atá an tréimhse reatha."
+
+#: lucos_eolas/metadata/models.py:570
 msgid "Festival Period"
 msgstr "Tréimhse Féile"
 
-#: lucos_eolas/metadata/models.py:557
+#: lucos_eolas/metadata/models.py:571
 msgid "Festival Periods"
 msgstr "Tréimhsí Féile"
 
-#: lucos_eolas/metadata/models.py:568
+#: lucos_eolas/metadata/models.py:582
 msgid ""
 "Cannot set a duration without a start day. Leave duration blank for a whole-"
 "month period, or set a start day."
@@ -347,167 +362,167 @@ msgstr ""
 "Ní féidir fad a shocrú gan lá tosaigh. Fág an fad bán le haghaidh tréimhse "
 "mhíosa iomláin, nó socraigh lá tosaigh."
 
-#: lucos_eolas/metadata/models.py:578
+#: lucos_eolas/metadata/models.py:592
 msgid "Season"
 msgstr "Séasúr"
 
-#: lucos_eolas/metadata/models.py:579
+#: lucos_eolas/metadata/models.py:593
 msgid "Seasons"
 msgstr "Séasúir"
 
-#: lucos_eolas/metadata/models.py:586
+#: lucos_eolas/metadata/models.py:600
 msgid "description"
 msgstr "tuairisc"
 
-#: lucos_eolas/metadata/models.py:592
+#: lucos_eolas/metadata/models.py:606
 msgid "year"
 msgstr "bliain"
 
-#: lucos_eolas/metadata/models.py:595
+#: lucos_eolas/metadata/models.py:609
 msgid "Approximate year of the memory"
 msgstr "Garbh-bhliain ar an gcuimhne"
 
-#: lucos_eolas/metadata/models.py:601
+#: lucos_eolas/metadata/models.py:615
 msgid "Memory"
 msgstr "Cuimhne"
 
-#: lucos_eolas/metadata/models.py:602
+#: lucos_eolas/metadata/models.py:616
 msgid "Memories"
 msgstr "Cuimhní"
 
-#: lucos_eolas/metadata/models.py:612
+#: lucos_eolas/metadata/models.py:626
 msgid "value"
 msgstr "luach"
 
-#: lucos_eolas/metadata/models.py:615
+#: lucos_eolas/metadata/models.py:629
 msgid "Approximate value of this number, up to 2 decimal places"
 msgstr "Garluach an uimhir seo, suas le 2 ionaid dheachúlacha"
 
-#: lucos_eolas/metadata/models.py:620
+#: lucos_eolas/metadata/models.py:634
 msgid "Number"
 msgstr "Uimhir"
 
-#: lucos_eolas/metadata/models.py:621
+#: lucos_eolas/metadata/models.py:635
 msgid "Numbers"
 msgstr "Uimhreacha"
 
-#: lucos_eolas/metadata/models.py:636
+#: lucos_eolas/metadata/models.py:650
 msgid "Mode of Transport"
 msgstr "Modh Iompair"
 
-#: lucos_eolas/metadata/models.py:637
+#: lucos_eolas/metadata/models.py:651
 msgid "Modes of Transport"
 msgstr "Modhanna Iompair"
 
-#: lucos_eolas/metadata/models.py:652 lucos_eolas/metadata/models.py:660
+#: lucos_eolas/metadata/models.py:666 lucos_eolas/metadata/models.py:674
 msgid "Means of Transport"
 msgstr "Cóir Iompair"
 
-#: lucos_eolas/metadata/models.py:679
+#: lucos_eolas/metadata/models.py:693
 msgid "Vehicle"
 msgstr "Feithicil"
 
-#: lucos_eolas/metadata/models.py:680
+#: lucos_eolas/metadata/models.py:694
 msgid "Vehicles"
 msgstr "Feithiclí"
 
-#: lucos_eolas/metadata/models.py:698 lucos_eolas/metadata/models.py:750
+#: lucos_eolas/metadata/models.py:712 lucos_eolas/metadata/models.py:764
 msgid "code"
 msgstr "cód"
 
-#: lucos_eolas/metadata/models.py:699
+#: lucos_eolas/metadata/models.py:713
 msgid "A valid ISO 639-5 code"
 msgstr "Cód bailí ISO 639-5"
 
-#: lucos_eolas/metadata/models.py:708
+#: lucos_eolas/metadata/models.py:722
 msgid "Language Family"
 msgstr "Fine Teangacha"
 
-#: lucos_eolas/metadata/models.py:709
+#: lucos_eolas/metadata/models.py:723
 msgid "Language Families"
 msgstr "Finte Teangacha"
 
-#: lucos_eolas/metadata/models.py:751
+#: lucos_eolas/metadata/models.py:765
 msgid "A valid ISO 639 code"
 msgstr "Cód bailí ISO 639"
 
-#: lucos_eolas/metadata/models.py:765
+#: lucos_eolas/metadata/models.py:779
 msgid "Language"
 msgstr "Teanga"
 
-#: lucos_eolas/metadata/models.py:766
+#: lucos_eolas/metadata/models.py:780
 msgid "Languages"
 msgstr "Teangacha"
 
-#: lucos_eolas/metadata/models.py:773 lucos_eolas/metadata/models.py:826
+#: lucos_eolas/metadata/models.py:787 lucos_eolas/metadata/models.py:840
 msgid "indigenous to"
 msgstr "dúchasach do"
 
-#: lucos_eolas/metadata/models.py:783
+#: lucos_eolas/metadata/models.py:797
 msgid "widely spoken in"
 msgstr "go forleathan labhartha i"
 
-#: lucos_eolas/metadata/models.py:799
+#: lucos_eolas/metadata/models.py:813
 msgid "Weather"
 msgstr "Aimsir"
 
-#: lucos_eolas/metadata/models.py:800
+#: lucos_eolas/metadata/models.py:814
 msgid "Weathers"
 msgstr "Aimsirí"
 
-#: lucos_eolas/metadata/models.py:808
+#: lucos_eolas/metadata/models.py:822
 msgid "Ethnic Group"
 msgstr "Grúpa Eitneach"
 
-#: lucos_eolas/metadata/models.py:809
+#: lucos_eolas/metadata/models.py:823
 msgid "Ethnic Groups"
 msgstr "Grúpaí Eitneacha"
 
-#: lucos_eolas/metadata/models.py:816
+#: lucos_eolas/metadata/models.py:830
 msgid "heritage language"
 msgstr "teanga oidhreachta"
 
-#: lucos_eolas/metadata/models.py:842
+#: lucos_eolas/metadata/models.py:856
 msgid "Direction"
 msgstr "Treo"
 
-#: lucos_eolas/metadata/models.py:843
+#: lucos_eolas/metadata/models.py:857
 msgid "Directions"
 msgstr "Treonna"
 
-#: lucos_eolas/metadata/models.py:851
+#: lucos_eolas/metadata/models.py:865
 msgid "Organisation"
 msgstr "Eagraíocht"
 
-#: lucos_eolas/metadata/models.py:852
+#: lucos_eolas/metadata/models.py:866
 msgid "Organisations"
 msgstr "Eagraíochtaí"
 
-#: lucos_eolas/metadata/models.py:872
+#: lucos_eolas/metadata/models.py:886
 msgid "Creative Work Type"
 msgstr "Cineál Saothair Chruthaitheach"
 
-#: lucos_eolas/metadata/models.py:873
+#: lucos_eolas/metadata/models.py:887
 msgid "Creative Work Types"
 msgstr "Cineálacha Saothair Chruthaitheacha"
 
-#: lucos_eolas/metadata/models.py:888 lucos_eolas/metadata/models.py:901
+#: lucos_eolas/metadata/models.py:902 lucos_eolas/metadata/models.py:915
 msgid "Creative Work"
 msgstr "Saothar Cruthaitheach"
 
-#: lucos_eolas/metadata/models.py:902
+#: lucos_eolas/metadata/models.py:916
 msgid "Creative Works"
 msgstr "Saothair Chruthaitheacha"
 
-#: lucos_eolas/metadata/models.py:916
+#: lucos_eolas/metadata/models.py:930
 msgid "Person"
 msgstr "Duine"
 
-#: lucos_eolas/metadata/models.py:935
+#: lucos_eolas/metadata/models.py:949
 msgid "Offence"
 msgstr "Cion"
 
-#: lucos_eolas/metadata/models.py:936
+#: lucos_eolas/metadata/models.py:950
 msgid "Offences"
 msgstr "Cionta"
 
@@ -609,11 +624,11 @@ msgstr "Roghnaigh"
 msgid "No results found for \"%(term)s\"."
 msgstr "Níl torthaí ar bith le fáil do \"%(term)s\"."
 
-#: lucos_eolas/settings.py:117
+#: lucos_eolas/settings.py:118
 msgid "Irish"
 msgstr "Gaelige"
 
-#: lucos_eolas/settings.py:118
+#: lucos_eolas/settings.py:119
 msgid "English"
 msgstr "Béarla"
 

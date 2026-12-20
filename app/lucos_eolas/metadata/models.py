@@ -1,5 +1,6 @@
 import os
 from django.core.exceptions import ValidationError
+from django.core.validators import MinValueValidator, MaxValueValidator
 from django.db import models
 from django.db.models.enums import ChoicesType
 from django.utils.translation import gettext_lazy as _
@@ -551,6 +552,19 @@ class FestivalPeriod(EolasModel):
 		rdf_predicate=EOLAS_NS.periodDurationDays,
 		rdf_label="Duration (days)",
 		db_comment="Number of days this period lasts. Null means one day (if start_day set) or the entire start_month (if start_day null).",
+	)
+	intensity = RDFFloatField(
+		default=1.0,
+		validators=[MinValueValidator(0.0), MaxValueValidator(1.0)],
+		verbose_name=_('intensity'),
+		help_text=_(
+			'How strongly this period boosts related music. 1 is the full boost, 0 is none. '
+			'Values in between are not proportional: 0.5 is much weaker than half of the full boost. '
+			'Only applies while the period is current.'
+		),
+		rdf_predicate=EOLAS_NS.periodIntensity,
+		rdf_label="Intensity",
+		db_comment="How strongly this period boosts related music, from 0 (none) to 1 (full boost).",
 	)
 	class Meta:
 		verbose_name = _('Festival Period')
