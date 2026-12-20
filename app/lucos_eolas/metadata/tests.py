@@ -1708,3 +1708,22 @@ class SmartTitleTest(SimpleTestCase):
 	def test_single_lowercase_word(self):
 		"""A single lowercase word is capitalised."""
 		self.assertEqual(smart_title('road'), 'Road')
+
+
+class EurovisionFestivalMigrationTest(TestCase):
+	"""The data migration creates an undated Eurovision Song Contest festival."""
+
+	def test_festival_exists_without_dates(self):
+		festival = Festival.objects.get(name='Eurovision Song Contest')
+		self.assertIsNone(festival.month)
+		self.assertIsNone(festival.day_of_month)
+		self.assertIsNone(festival.commemorates)
+		self.assertEqual(festival.wikipedia_slug, 'Eurovision_Song_Contest')
+		self.assertFalse(FestivalPeriod.objects.filter(festival=festival).exists())
+
+	def test_migration_is_idempotent(self):
+		import importlib
+		migration = importlib.import_module('lucos_eolas.metadata.migrations.0057_populate_eurovision_festival')
+		from django.apps import apps
+		migration.populate_eurovision(apps, None)
+		self.assertEqual(Festival.objects.filter(name='Eurovision Song Contest').count(), 1)
