@@ -16,11 +16,12 @@
     "default": {
         "asgiref": {
             "hashes": [
-                "sha256:034cc8cbf72d00553b4be256703ac545120b4e50af13b49dec99da899aeeecb4",
-                "sha256:f9596a2434512686473d50f96ff6207fbba49ae1a785dfac614df4aeb085674d"
+                "sha256:3304fce373d20fcfe5aa986f489e93981e8ef83a002c6fa2525d7a549048f928",
+                "sha256:45b323f140cf35211151344b25541a7221a54ac103353dff0eb9ef3a70817bf9"
             ],
+            "index": "pypi",
             "markers": "python_version >= '3.11'",
-            "version": "==3.13.0"
+            "version": "==3.14.0"
         },
         "certifi": {
             "hashes": [
@@ -458,12 +459,12 @@
         },
         "pyparsing": {
             "hashes": [
-                "sha256:928ae7e20211f3b6f3915a72f06a0cfd29ab9d24279dd6346b6b1a7146397d36",
-                "sha256:ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4"
+                "sha256:908d480b884e4c8418067f47abf4c4a90ac920b2b4e9436d6ca18080337b2dac",
+                "sha256:dc235457bb2f8ec8dd7c902195634c4287a65c7a8cd616570a530538299fc260"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.9'",
-            "version": "==3.3.3"
+            "version": "==3.3.4"
         },
         "rdflib": {
             "hashes": [
