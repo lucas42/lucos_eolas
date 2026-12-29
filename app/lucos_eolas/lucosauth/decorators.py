@@ -32,14 +32,14 @@ def api_auth(func=None, *, required_scope=None):
 				authmeth, auth = request.META['HTTP_AUTHORIZATION'].split(' ', 1)
 			except ValueError:
 				return HttpResponse(status=400)
-			if authmeth.lower() in ('key', 'bearer'):
-				user = getUserByKey(apikey=auth)
-				if user:
-					request.user = user
-					if required_scope and not user.has_scope(required_scope):
-						return HttpResponse(status=403)
-				else:
-					return HttpResponse(status=403)
+			if authmeth.lower() not in ('key', 'bearer'):
+				return HttpResponse(status=401)
+			user = getUserByKey(apikey=auth)
+			if not user:
+				return HttpResponse(status=403)
+			request.user = user
+			if required_scope and not user.has_scope(required_scope):
+				return HttpResponse(status=403)
 			return f(request, *args, **kwargs)
 		return _decorator
 	# Support both @api_auth and @api_auth(required_scope='...')
