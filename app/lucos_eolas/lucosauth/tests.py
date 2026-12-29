@@ -321,13 +321,13 @@ class ApiAuthDecoratorTest(SimpleTestCase):
         response, _ = self._call_bad_key(f'Bearer badkey')
         self.assertEqual(response.status_code, 403)
 
-    def test_unknown_scheme_passes_through_to_view(self):
-        # Unknown scheme falls through without setting user — view proceeds but user is unset
-        # (existing behaviour: only key/bearer set request.user; other schemes pass through)
-        view = _make_view()
-        request = _make_request('Basic dXNlcjpwYXNz')
-        response = view(request)
-        self.assertEqual(response.status_code, 200)
+    def test_unknown_scheme_returns_401_without_calling_view(self):
+        for required_scope in [None, 'eolas:read']:
+            view = MagicMock(return_value=HttpResponse())
+            protected = api_auth(view, required_scope=required_scope)
+            response = protected(_make_request('Basic dXNlcjpwYXNz'))
+            self.assertEqual(response.status_code, 401)
+            view.assert_not_called()
 
     def test_api_auth_is_csrf_exempt(self):
         # api_auth-decorated views must be CSRF-exempt so that external API clients
