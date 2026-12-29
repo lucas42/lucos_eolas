@@ -382,7 +382,7 @@ class HistoricalEvent(EolasModel):
 		blank=True,
 		help_text=_('Approximate year the event started, in the Gregorian Calendar'),
 		rdf_predicate=EOLAS_NS.startYear,
-		rdf_label="Occured On",
+		rdf_label="Started In",
 		db_comment='The approximate point in time an event began',
 	)
 	end_year = RDFYearField(
@@ -391,7 +391,7 @@ class HistoricalEvent(EolasModel):
 		blank=True,
 		help_text=_('Approximate year the event ended, in the Gregorian Calendar'),
 		rdf_predicate=EOLAS_NS.endYear,
-		rdf_label="Occured On",
+		rdf_label="Ended In",
 		db_comment='The approximate point in time an event finished',
 	)
 	class Meta:
@@ -609,7 +609,7 @@ class Memory(EolasModel):
 		blank=True,
 		help_text=_('Approximate year of the memory'),
 		rdf_predicate=EOLAS_NS.occuredOn,
-		rdf_label="Occured On",
+		rdf_label="Occurred In",
 		db_comment='The point in time a memory is recalling.',
 	)
 	class Meta:
