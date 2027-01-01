@@ -9,7 +9,7 @@ gunicorn = "*"
 psycopg = {extras = ["c"], version = "*"}
 rdflib = "*"
 requests = "*"
-lucos_loganne_pythonclient = ">=1.0.26"
+lucos_loganne_pythonclient = ">=3.0.0"
 PyJWT = "*"
 cryptography = "*"
 
